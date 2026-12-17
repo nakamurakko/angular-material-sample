@@ -4,6 +4,7 @@ import { BadgeSampleComponent } from './badge-sample/badge-sample.component';
 import { BottomSheetSampleComponent } from './bottom-sheet-sample/bottom-sheet-sample.component';
 import { CheckboxSampleComponent } from './checkbox-sample/checkbox-sample.component';
 import { ChipsSampleComponent } from './chips-sample/chips-sample.component';
+import { DatepickerSampleComponent } from './datepicker-sample/datepicker-sample.component';
 import { DialogSampleComponent } from './dialog-sample/dialog-sample.component';
 import { ExpansionPanelSampleComponent } from './expansion-panel-sample/expansion-panel-sample.component';
 import { FormFieldSampleComponent } from './form-field-sample/form-field-sample.component';
@@ -17,6 +18,7 @@ export const routes: Routes = [
   { path: 'bottom-sheet-sample', component: BottomSheetSampleComponent },
   { path: 'checkbox-sample', component: CheckboxSampleComponent },
   { path: 'chips-sample', component: ChipsSampleComponent },
+  { path: 'datepicker-sample', component: DatepickerSampleComponent },
   { path: 'dialog-sample', component: DialogSampleComponent },
   { path: 'expansion-panel-sample', component: ExpansionPanelSampleComponent },
   { path: 'form-field-sample', component: FormFieldSampleComponent },

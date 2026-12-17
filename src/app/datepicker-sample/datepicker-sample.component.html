@@ -1,0 +1,17 @@
+<p>datepicker-sample works!</p>
+
+<div>
+  <mat-form-field>
+    <mat-label>選択してください</mat-label>
+    <input matInput
+           placeholder="YYYY/MM/DD"
+           [matDatepicker]="picker"
+           [(ngModel)]="selectedDate">
+    <mat-hint>YYYY/MM/DD</mat-hint>
+    <mat-datepicker-toggle matIconSuffix
+                           [for]="picker" />
+    <mat-datepicker #picker />
+  </mat-form-field>
+</div>
+
+<p>選択した日 : {{ selectedDate()?.toLocaleDateString() }}</p>
